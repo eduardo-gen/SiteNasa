@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA - Imagem do seu Nascimento</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars-container"></div>
+    
+    <main class="container">
+        <header>
+            <h1>Cosmos Explorer</h1>
+            <p>Descubra o que a NASA capturou no dia em que você nasceu</p>
+        </header>
+
+        <section class="input-section glass">
+            <div class="form-group">
+                <label for="birth-date">Sua data de nascimento:</label>
+                <input type="date" id="birth-date" max="" min="1995-06-16">
+            </div>
+            <button id="explore-btn">Explorar o Universo</button>
+        </section>
+
+        <section id="result-section" class="result-section glass hidden">
+            <h2 id="image-title"></h2>
+            <div class="image-wrapper">
+                <div class="loader" id="loader"></div>
+                <img id="nasa-image" src="" alt="NASA APOD">
+                <iframe id="nasa-video" src="" frameborder="0" allowfullscreen class="hidden"></iframe>
+            </div>
+            <p id="image-description"></p>
+        </section>
+
+        <div id="error-msg" class="error-msg hidden"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
